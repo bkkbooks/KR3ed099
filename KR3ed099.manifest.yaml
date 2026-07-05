@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ed099_000.yaml, hash: 'sha256:b4df07e4cc4824f0200593537c8f7b0f9a6eaef9a5f25d68fca87fdbd029fdeb'}
+  - {seq: 0, filename: KR3ed099_000.yaml, hash: 'sha256:903a88b19a2367085eedc0ba7a609094c73e686c12d01566ae60964f3e5f9eec'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed099_000.markers.yaml, hash: 'sha256:6f3e02f9f1a4d6ad0d14799d3156a05146b7327b00527dc272b81b9fcf9e8fbd'}
+  - {seq: 0, role: markers, filename: assets/KR3ed099_000.markers.yaml, hash: 'sha256:ea0eeaf6deacc80e26580ad99f58341ae24ae97086241bee899ec8b02b51be1e'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1001,7 +1001,4 @@ table_of_contents:
   label: 小兒雜症
   type: section
   level: 2
-hash: sha256:edc25883a7a5e2df96266163542159cdc7562fb6c45ae6763c6b3c678c40f18d
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:f24cd087192c56bb191e7258f2301756fdd9b02a87e100690679f10f4f0b52fa
