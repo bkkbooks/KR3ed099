@@ -19,7 +19,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ed099_000-jc.yaml, hash: 'sha256:903a88b19a2367085eedc0ba7a609094c73e686c12d01566ae60964f3e5f9eec'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ed099_000-jc.markers.yaml, hash: 'sha256:c3d514a9c16e4567495f6dcca448f52fd6661a7f0485b34ff125eb162afa0615'}
+  - {seq: 0, role: markers, filename: assets/KR3ed099_000-jc.markers.yaml, hash: 'sha256:e9ee7aedf7e82fb5892dd113c3a9392141476a73a75ac04e64ca9228a93e23fe'}
 table_of_contents:
 - ref:
     seq: 0
@@ -1001,4 +1001,4 @@ table_of_contents:
   label: 小兒雜症
   type: section
   level: 2
-hash: sha256:eb987f19197d4e5d72c135c3614ad7968f0605fa671801eb592e2ceb22ceba2c
+hash: sha256:1a706bcb590f74a723defa381998626cc2f1b5e6895334201d7cb264a50946bf
